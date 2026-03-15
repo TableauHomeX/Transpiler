@@ -1,0 +1,22 @@
+# Generated SQL output — regenerate with the transpiler
+output_*/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+
+# Secrets — never commit these
+.env
+*.p8
+*.pem
+snowflake_private_key*
+
+# OS
+.DS_Store
+Thumbs.db

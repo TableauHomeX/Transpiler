@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tfl-transpiler"
+version = "0.1.0"
+description = "Tableau Prep (.tfl) → Snowflake SQL transpiler"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.0",
+    "jinja2>=3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+tfl-transpiler = "tfl_transpiler.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
